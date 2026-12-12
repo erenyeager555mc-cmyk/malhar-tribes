@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malhar Tribes — Coastal Seafood Restobar &amp; Live Music | Marol, Andheri East, Mumbai</title>
+  <meta name="description" content="Malhar Tribes (Malhaar Tribes) in Marol, Andheri East, Mumbai. Goa-shack inspired coastal restobar serving Malwani, Goan &amp; Mangalorean seafood, full bar, and live music until 1:30 AM." />
+  <meta name="theme-color" content="#14100E" />
+
+  <meta property="og:title" content="Malhar Tribes — Coastal Seafood Restobar &amp; Live Music, Mumbai" />
+  <meta property="og:description" content="Coastal Seafood, Goan &amp; Malwani Classics, Craft Cocktails &amp; Live Acoustic Nights in Marol, Andheri East. Call 076660 00444." />
+  <meta property="og:type" content="restaurant.restaurant" />
+  <meta property="og:image" content="assets/images/hero-shack-ambience.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Malhar Tribes",
+    "alternateName": "Malhaar Tribes Restobar",
+    "description": "Vibrant Goa-shack inspired restobar in Marol, Andheri East, Mumbai specializing in Goan, Malwani, and Mangalorean seafood, live music, and a full bar.",
+    "telephone": "+91-76660-00444",
+    "priceRange": "₹1,600–₹2,500 for two",
+    "servesCuisine": ["Coastal Seafood", "Malwani", "Goan", "Mangalorean", "Maharashtrian", "North Indian", "Chinese"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Steelmade Industrial Estate, Marol Maroshi Road, Opposite Jalaram Traders, Gamdevi, Marol, Andheri East",
+      "addressLocality": "Mumbai",
+      "addressRegion": "MH",
+      "postalCode": "400059",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 19.1130,
+      "longitude": 72.8835
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.4",
+      "reviewCount": "2500"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Live Mumbai Restobar Status Bar -->
+  <div class="top-strip">
+    <div class="container top-strip__inner">
+      <div class="live-status" id="liveStatusPill">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="liveStatusText">Open Tonight · Until 1:30 AM IST</span>
+      </div>
+      <div class="top-strip__meta">
+        <span>Marol, Andheri East (Near Marol Metro)</span>
+        <span class="dot-sep" aria-hidden="true">•</span>
+        <span>Live Music Post 8:00 PM</span>
+        <span class="dot-sep" aria-hidden="true">•</span>
+        <a href="tel:+917666000444" class="top-strip__phone">076660 00444</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Malhar Tribes Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="36" height="36" rx="10" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M10 24C13.5 21 16.5 21 20 24C23.5 27 26.5 27 30 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+            <path d="M10 18.5C13.5 15.5 16.5 15.5 20 18.5C23.5 21.5 26.5 21.5 30 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.75"/>
+            <circle cx="20" cy="11.5" r="2.5" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Malhar Tribes</span>
+          <span class="brand-sub">Coastal Kitchen · Restobar</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#vibe">The Shack</a>
+        <a href="#menu">Menu</a>
+        <a href="#live-bar">Bar &amp; Music</a>
+        <a href="#timings">Timings</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Directions</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+917666000444" class="btn btn--ghost btn--sm hide-sm">Call 076660 00444</a>
+        <button type="button" class="btn btn--amber btn--sm hide-sm" data-open-booking>Book Table</button>
+        <button type="button" class="menu-toggle" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#vibe">The Goa-Shack Vibe</a>
+      <a href="#menu">Coastal Menu &amp; Thalis</a>
+      <a href="#live-bar">Full Bar &amp; Live Music</a>
+      <a href="#timings">Hours &amp; Split Timings</a>
+      <a href="#gallery">Photo Gallery</a>
+      <a href="#visit">Location &amp; Metro Guide</a>
+      <div class="mobile-nav__cta">
+        <button type="button" class="btn btn--amber btn--full" data-open-booking>Reserve a Table</button>
+        <a href="tel:+917666000444" class="btn btn--outline-light btn--full">Call 076660 00444</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-pills">
+            <a href="#reviews" class="trust-pill">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <strong>4.4</strong>
+              <span>(2,500+ Diner Reviews)</span>
+            </a>
+            <span class="music-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Live Acoustic Nights · Post 8 PM
+            </span>
+          </div>
+
+          <p class="hero-kicker">Marol, Andheri East · Mumbai’s Coastal Escape</p>
+          <h1 class="hero-title">
+            Goa-Shack Soul. <em>Malwani</em> Fire &amp; Late-Night Craft Pours.
+          </h1>
+          <p class="hero-desc">
+            Tucked inside Marol Maroshi Road, <strong>Malhar Tribes</strong> brings open-air bamboo canopies, tribal lantern warmth, live music, and authentic coastal seafood — from Surmai Tawa Fry and Butter Garlic Crab to Sri Lankan Curry and Tender Coconut Payasam.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn--amber btn--lg" data-open-booking>
+              Reserve a Table
+            </button>
+            <a href="#menu" class="btn btn--outline-light btn--lg">
+              Explore Coastal Menu
+            </a>
+            <a
+              href="https://www.google.com/maps/search/malhar+tribes/data=!4m2!3m1!1s0x3be7c8145cb7388b:0xc124c6735ae2edac"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--ghost-light btn--lg"
+            >
+              Get Directions ↗
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span>Today’s Service</span>
+              <strong id="heroTodayHours">11:00 AM – 1:30 AM</strong>
+            </div>
+            <div class="hero-stat">
+              <span>Cuisine Focus</span>
+              <strong>Malwani · Goan · Coastal</strong>
+            </div>
+            <div class="hero-stat">
+              <span>Average Cost</span>
+              <strong>₹1,600–2,500 for two</strong>
+            </div>
+            <div class="hero-stat">
+              <span>Bar &amp; Seating</span>
+              <strong>Full Bar · Open-Air &amp; AC</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-photo hero-photo--main">
+            <img
+              src="assets/images/hero-shack-ambience.jpg"
+              alt="Open-air Goa-shack inspired courtyard with warm string lights, bamboo canopy, and teakwood tables at Malhar Tribes Mumbai"
+              fetchpriority="high"
+            />
+            <figcaption class="hero-photo__tag">
+              Open-Air Shack &amp; AC Dining · Marol
+            </figcaption>
+          </figure>
+
+          <figure class="hero-photo hero-photo--float">
+            <img
+              src="assets/images/dish-seafood-thali.jpg"
+              alt="Authentic Malwani Coastal Seafood Thali with Surmai fry, curry, solkadhi, and rice bhakris"
+            />
+            <figcaption class="float-caption">
+              <strong>Coastal Thalis</strong>
+              <span>Surmai · Pomfret · Crab</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights Strip -->
+    <section class="highlights-bar" aria-label="Restobar Highlights">
+      <div class="container highlights-grid">
+        <div class="highlight-item">
+          <span class="highlight-icon" aria-hidden="true">🦀</span>
+          <div>
+            <h3>Fresh Coastal Catch</h3>
+            <p>Surmai, Pomfret, Stuffed Bombil, Butter Garlic Crab &amp; Squid</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-icon" aria-hidden="true">🎸</span>
+          <div>
+            <h3>Live Music Evenings</h3>
+            <p>Bollywood unplugged &amp; acoustic sets post 8:00 PM</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-icon" aria-hidden="true">🍹</span>
+          <div>
+            <h3>Full Craft Bar</h3>
+            <p>Coastal kokum cocktails, chilled draughts &amp; classic spirits</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-icon" aria-hidden="true">🚇</span>
+          <div>
+            <h3>Steps from Marol Metro</h3>
+            <p>Quick access via Marol Naka Metro &amp; Marol Maroshi Rd</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Seating Zones -->
+    <section class="section section--sand vibe-section" id="vibe">
+      <div class="container vibe-grid">
+        <div class="vibe-media">
+          <div class="zone-tabs" role="tablist" aria-label="Dining Zones">
+            <button type="button" class="zone-tab is-active" role="tab" aria-selected="true" data-zone="courtyard">
+              Open-Air Shack
+            </button>
+            <button type="button" class="zone-tab" role="tab" aria-selected="false" data-zone="music">
+              Live Music Stage
+            </button>
+            <button type="button" class="zone-tab" role="tab" aria-selected="false" data-zone="bar">
+              Bar &amp; AC Lounge
+            </button>
+          </div>
+
+          <div class="zone-card">
+            <img
+              id="zoneImg"
+              src="assets/images/hero-shack-ambience.jpg"
+              alt="Open-Air Shack Courtyard at Malhar Tribes"
+            />
+            <div class="zone-card__body">
+              <strong id="zoneTitle">The Goa-Shack Courtyard</strong>
+              <p id="zoneDesc">Bamboo-thatched roofs, warm Edison string lights, terracotta lanterns, and lush palms — an effortless coastal escape right in the heart of Andheri East.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="vibe-copy">
+          <span class="section-tag">The Malhar Vibe</span>
+          <h2 class="section-title">Far From Mumbai Traffic. Minutes From Marol Metro.</h2>
+          <p class="lead-copy">
+            Malhar Tribes blends rustic tribal artistry and breezy Goa-shack charm with the bold culinary traditions of Maharashtra’s Konkan coast, Goa, and Mangalore.
+          </p>
+          <p class="body-copy">
+            Whether you’re booking a spirited office Friday with Butter Garlic Crab and craft cocktails, a Sunday family seafood thali lunch, or a late-night acoustic dinner until 1:30 AM, every corner is built for unhurried conversation.
+          </p>
+
+          <div class="vibe-pillars">
+            <div class="pillar">
+              <span class="pillar__num">01</span>
+              <div>
+                <h4>Konkan, Goan &amp; Mangalorean Heritage</h4>
+                <p>Stone-ground masalas, fresh coconut milk curries, rava-crusted fish, and flaky multigrain kombdi vade.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar__num">02</span>
+              <div>
+                <h4>Crowd-Pleasing Multi-Cuisine Kitchen</h4>
+                <p>Alongside coastal icons, enjoy North Indian kebabs, Sichuan wok plates, and signature vegetarian starters like Palak Papdi Chaat &amp; Beetroot Appam.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar__num">03</span>
+              <div>
+                <h4>Made for Groups &amp; Late Nights</h4>
+                <p>Spacious wooden communal tables, energetic live music after 8:00 PM, and kitchen &amp; bar open till 1:30 AM.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="vibe-actions">
+            <button type="button" class="btn btn--terracotta" data-open-booking="group">
+              Book Group Table
+            </button>
+            <a href="#timings" class="btn btn--outline-dark">Check Split &amp; Weekend Hours</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu Section -->
+    <section class="section section--dark menu-section" id="menu">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="section-tag section-tag--gold">Coastal Kitchen &amp; Bar Menu</span>
+            <h2 class="section-title section-title--light">Signature Plates From Coast to Table</h2>
+            <p class="section-sub-light">
+              Crafted around Malhar Tribes’ most loved seafood, coastal curries, vegetarian plates, and house desserts. *(Prices shown are indicative diner averages in INR.)*
+            </p>
+          </div>
+          <div class="menu-search-box">
+            <label for="menuSearch" class="sr-only">Search menu</label>
+            <input type="search" id="menuSearch" placeholder="Search crab, surmai, ghee roast, veg..." autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="menu-controls">
+          <div class="menu-tabs" role="tablist" aria-label="Menu Categories">
+            <button type="button" class="menu-tab is-active" data-category="all">All Signatures</button>
+            <button type="button" class="menu-tab" data-category="seafood">Coastal Seafood &amp; Thalis</button>
+            <button type="button" class="menu-tab" data-category="mains">Chicken, Mutton &amp; Curries</button>
+            <button type="button" class="menu-tab" data-category="veg">Veg Specials &amp; Chaat</button>
+            <button type="button" class="menu-tab" data-category="bar-desserts">Bar, Cocktails &amp; Desserts</button>
+          </div>
+
+          <div class="diet-chips">
+            <button type="button" class="diet-chip is-active" data-filter="all">Show All</button>
+            <button type="button" class="diet-chip" data-filter="signature">★ Most Ordered</button>
+            <button type="button" class="diet-chip" data-filter="veg">🌿 Vegetarian</button>
+            <button type="button" class="diet-chip" data-filter="spicy">🌶️ Bold Coastal Spice</button>
+          </div>
+        </div>
+
+        <!-- Photographed Signature Dishes -->
+        <div class="dish-photo-grid" id="dishPhotoGrid"></div>
+
+        <!-- Categorized Menu List -->
+        <div class="menu-columns" id="menuColumns"></div>
+
+        <div class="menu-cta-bar">
+          <div>
+            <strong>Planning a Seafood Feast or Group Celebration?</strong>
+            <span>Avg. ₹1,600–₹2,500 for two · Full Bar · Veg &amp; Non-Veg Kitchen</span>
+          </div>
+          <div class="menu-cta-bar__btns">
+            <a href="tel:+917666000444" class="btn btn--outline-light">Call 076660 00444</a>
+            <button type="button" class="btn btn--amber" data-open-booking>Reserve Table</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Music & Full Bar Feature -->
+    <section class="bar-band" id="live-bar">
+      <div class="container bar-grid">
+        <div class="bar-visuals">
+          <img
+            src="assets/images/live-music-evening.jpg"
+            alt="Acoustic guitarist and singer performing under warm string lights at Malhar Tribes"
+            class="bar-img bar-img--wide"
+          />
+          <img
+            src="assets/images/bar-coastal-cocktails.jpg"
+            alt="Ruby Kokum Spice Margarita and Smoked Pineapple Tamarind Cocktail on dark wood bar"
+            class="bar-img bar-img--inset"
+          />
+        </div>
+
+        <div class="bar-copy">
+          <span class="section-tag section-tag--gold">After Sundown at Malhar</span>
+          <h2 class="section-title section-title--light">Live Acoustic Sets &amp; Coastal Craft Pours</h2>
+          <p class="section-sub-light">
+            As evening sets over Marol, the courtyard lights warm up and live unplugged performers take the stage post <strong>8:00 PM</strong>. Pair the music with kokum-spiced cocktails, chilled draughts, and sizzling clay-pot starters till <strong>1:30 AM</strong>.
+          </p>
+
+          <ul class="bar-highlights">
+            <li><strong>Live Music:</strong> Bollywood unplugged &amp; acoustic sets post 8:00 PM</li>
+            <li><strong>Coastal Bar:</strong> Signature kokum &amp; tamarind mixes, beers, and premium pours</li>
+            <li><strong>Late-Night Kitchen:</strong> Open until 1:30 AM daily for dinner &amp; bar bites</li>
+          </ul>
+
+          <div class="bar-actions">
+            <button type="button" class="btn btn--amber" data-open-booking="live-music">
+              Reserve for Live Music Night
+            </button>
+            <a href="tel:+917666000444" class="btn btn--ghost-light">Inquire About Group Tables</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exact Timings Section -->
+    <section class="section section--sand timings-section" id="timings">
+      <div class="container timings-grid">
+        <div class="timings-copy">
+          <span class="section-tag">Hours &amp; Service Schedule</span>
+          <h2 class="section-title">Lunch Sessions, Evening Bar &amp; Weekend All-Day</h2>
+          <p class="body-copy">
+            Note our weekday afternoon break between lunch and evening service (Monday–Thursday, 3:00 PM – 6:00 PM). From Friday through Sunday, we stay open straight through from 11:00 AM until 1:30 AM.
+          </p>
+
+          <div class="today-card">
+            <div class="today-card__top">
+              <span class="today-dot" aria-hidden="true"></span>
+              <strong id="todayScheduleTitle">Today in Mumbai (IST)</strong>
+            </div>
+            <div class="today-card__rows" id="todayScheduleSummary"></div>
+          </div>
+
+          <div class="timings-note">
+            <strong>Pro Tip for Weekends:</strong> Friday–Sunday evenings with live music fill up quickly post 8:00 PM — reserving ahead is recommended.
+          </div>
+        </div>
+
+        <div class="timings-panel">
+          <div class="schedule-tabs" role="tablist" aria-label="Service Schedules">
+            <button type="button" class="schedule-tab is-active" role="tab" aria-selected="true" data-sched="restaurant">
+              Dining &amp; Bar
+            </button>
+            <button type="button" class="schedule-tab" role="tab" aria-selected="false" data-sched="lunch">
+              Lunch Window
+            </button>
+            <button type="button" class="schedule-tab" role="tab" aria-selected="false" data-sched="liveMusic">
+              Live Music &amp; Late Bar
+            </button>
+          </div>
+
+          <div class="schedule-box">
+            <div class="schedule-box__head">
+              <div>
+                <h3 id="schedHeading">Dining &amp; Bar Hours</h3>
+                <p id="schedSub">Open-air shack &amp; indoor AC seating</p>
+              </div>
+              <span class="sched-badge" id="schedBadge">Till 1:30 AM</span>
+            </div>
+            <div class="sched-rows" id="schedRows"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section section--dark gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="section-tag section-tag--gold">Visual Tour</span>
+            <h2 class="section-title section-title--light">Inside Malhar Tribes</h2>
+            <p class="section-sub-light">Click any photograph to view full size.</p>
+          </div>
+          <div class="gallery-filters">
+            <button type="button" class="diet-chip is-active" data-gal="all">All</button>
+            <button type="button" class="diet-chip" data-gal="ambience">Shack &amp; Live Music</button>
+            <button type="button" class="diet-chip" data-gal="food">Seafood &amp; Plates</button>
+            <button type="button" class="diet-chip" data-gal="bar">Bar &amp; Desserts</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section section--sand reviews-section" id="reviews">
+      <div class="container">
+        <div class="rating-hero-bar">
+          <div class="rating-score">
+            <span class="rating-num">4.4</span>
+            <div>
+              <div class="rating-stars" aria-label="4.4 out of 5 stars">★★★★★</div>
+              <p>Rated across <strong>2,500+ Mumbai Diners</strong> on Google, Zomato &amp; EazyDiner</p>
+            </div>
+          </div>
+          <div class="rating-tags">
+            <span>“Authentic coastal masala”</span>
+            <span>“Goa beach-shack vibe in Marol”</span>
+            <span>“Butter Garlic Crab &amp; Stuffed Bombil”</span>
+            <span>“Great live music nights”</span>
+          </div>
+        </div>
+
+        <div class="reviews-cards">
+          <article class="rev-card">
+            <div class="rev-card__top">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span>Seafood Enthusiast</span>
+            </div>
+            <p>
+              “Hands down one of the best coastal spots in Andheri East. The Stuffed Bombil, Surmai Tawa Fry, and Butter Garlic Crab taste freshly caught, and the Tender Coconut Payasam is the ideal finish.”
+            </p>
+            <strong>Dinner &amp; Seafood Thali</strong>
+          </article>
+
+          <article class="rev-card">
+            <div class="rev-card__top">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span>Friday Night Group</span>
+            </div>
+            <p>
+              “Feels like stepping into a Goan shack tucked inside Marol. Warm bamboo lighting, great Bollywood unplugged live music post 8 PM, and super attentive staff even for large tables.”
+            </p>
+            <strong>Live Music &amp; Cocktails</strong>
+          </article>
+
+          <article class="rev-card">
+            <div class="rev-card__top">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span>Marol Local Regular</span>
+            </div>
+            <p>
+              “Love that both seafood lovers and vegetarians eat happily here — Sri Lankan Chicken and Kombdi Vade alongside Palak Papdi Chaat and Beetroot Appam. Super convenient walk from Marol Metro.”
+            </p>
+            <strong>Mixed Group Dining</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Metro Arrival Guide -->
+    <section class="section section--dark visit-section" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-info">
+          <span class="section-tag section-tag--gold">Find Us in Andheri East</span>
+          <h2 class="section-title section-title--light">Visit Malhar Tribes</h2>
+          <p class="section-sub-light">
+            Located inside Steelmade Industrial Estate on Marol Maroshi Road — a short walk from Marol Naka Metro Station.
+          </p>
+
+          <div class="loc-card">
+            <div class="loc-row">
+              <span class="loc-icon" aria-hidden="true">📍</span>
+              <div>
+                <strong>Full Address</strong>
+                <p id="fullAddressText">
+                  Steelmade Industrial Estate, Marol Maroshi Road, Opposite Jalaram Traders / Punjab National Bank, Gamdevi, Marol, Andheri East, Mumbai, Maharashtra 400059
+                </p>
+              </div>
+            </div>
+            <div class="loc-row">
+              <span class="loc-icon" aria-hidden="true">📞</span>
+              <div>
+                <strong>Reservations &amp; Direct Line</strong>
+                <p><a href="tel:+917666000444">076660 00444</a> · Table Bookings, Group Seating &amp; Inquiries</p>
+              </div>
+            </div>
+            <div class="loc-row">
+              <span class="loc-icon" aria-hidden="true">🚇</span>
+              <div>
+                <strong>Arrival Landmark</strong>
+                <p>Look for Steelmade Industrial Estate opposite Jalaram Traders / PNB — 5 min from Marol Naka Metro.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="visit-btns">
+            <a
+              href="https://www.google.com/maps/search/malhar+tribes/data=!4m2!3m1!1s0x3be7c8145cb7388b:0xc124c6735ae2edac"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--amber"
+            >
+              Open in Google Maps ↗
+            </a>
+            <button type="button" class="btn btn--outline-light" id="copyAddressBtn">Copy Address</button>
+            <button type="button" class="btn btn--terracotta" data-open-booking>Reserve via Google / Partners</button>
+          </div>
+        </div>
+
+        <div class="visit-map-box">
+          <div class="map-wrap">
+            <div class="map-fallback" aria-hidden="true">
+              <div class="map-grid-bg"></div>
+              <div class="map-road map-road--h"><span>Marol Maroshi Road</span></div>
+              <div class="map-road map-road--v"><span>Andheri–Kurla Rd</span></div>
+              <div class="map-chip map-chip--metro">🚇 Marol Naka Metro · 5 min</div>
+              <div class="map-chip map-chip--landmark">Opp. Jalaram Traders / PNB</div>
+              <div class="map-pin">
+                <span class="map-pin__ring"></span>
+                <span class="map-pin__dot"></span>
+                <div class="map-pin__card">
+                  <strong>Malhar Tribes</strong>
+                  <span>Steelmade Industrial Estate, Marol</span>
+                </div>
+              </div>
+            </div>
+            <iframe
+              title="Malhar Tribes Marol Location Map"
+              src="https://maps.google.com/maps?q=19.1130,72.8835&z=16&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+          <div class="map-bar">
+            <div>
+              <strong>Malhar Tribes Restobar</strong>
+              <span>4.4 ★ · Steelmade Industrial Estate, Marol</span>
+            </div>
+            <a
+              href="https://www.google.com/maps/search/malhar+tribes/data=!4m2!3m1!1s0x3be7c8145cb7388b:0xc124c6735ae2edac"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--amber btn--sm"
+            >
+              Directions
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand brand--footer">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="2" width="36" height="36" rx="10" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10 24C13.5 21 16.5 21 20 24C23.5 27 26.5 27 30 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+              <circle cx="20" cy="11.5" r="2.5" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Malhar Tribes</span>
+            <span class="brand-sub">Goan · Malwani · Mangalorean Restobar</span>
+          </span>
+        </div>
+        <p class="footer-about">
+          Mumbai’s Goa-shack inspired coastal restobar in Marol, Andheri East. Fresh catch, live acoustic nights, and full bar hospitality until 1:30 AM.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#vibe">The Shack &amp; Zones</a></li>
+          <li><a href="#menu">Seafood &amp; Kitchen Menu</a></li>
+          <li><a href="#live-bar">Live Music &amp; Full Bar</a></li>
+          <li><a href="#timings">Hours &amp; Split Shifts</a></li>
+          <li><a href="#gallery">Photo Gallery</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <ul class="footer-hours">
+          <li><span>Mon – Thu Lunch</span><span>11:30 AM – 3:00 PM</span></li>
+          <li><span>Mon – Thu Dinner</span><span>6:00 PM – 1:30 AM</span></li>
+          <li><span>Fri – Sun</span><span>11:00 AM – 1:30 AM</span></li>
+          <li><span>Live Music</span><span>Post 8:00 PM</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Reservations</h4>
+        <p class="footer-addr">
+          Steelmade Industrial Estate, Marol Maroshi Rd, Gamdevi, Marol, Andheri East, Mumbai 400059
+        </p>
+        <p class="footer-tel"><a href="tel:+917666000444">076660 00444</a></p>
+        <button type="button" class="btn btn--amber btn--sm" data-open-booking>Book a Table</button>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear">2026</span> Malhar Tribes, Marol, Mumbai. All rights reserved.</p>
+      <p>Coastal Seafood · Full Bar · Live Music · Open Till 1:30 AM</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Quick Dock -->
+  <div class="mobile-dock" aria-label="Quick Actions">
+    <a href="tel:+917666000444" class="dock-btn">Call Now</a>
+    <a
+      href="https://www.google.com/maps/search/malhar+tribes/data=!4m2!3m1!1s0x3be7c8145cb7388b:0xc124c6735ae2edac"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="dock-btn"
+    >
+      Directions
+    </a>
+    <button type="button" class="dock-btn dock-btn--amber" data-open-booking>Book Table</button>
+  </div>
+
+  <!-- Table Reservation Modal -->
+  <div class="modal-backdrop" id="bookingModal" hidden role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeBookingModal" aria-label="Close reservation modal">&times;</button>
+
+      <div id="bookingFormState">
+        <span class="section-tag section-tag--gold">Malhar Tribes · Google &amp; Direct Booking</span>
+        <h2 id="bookingModalTitle">Reserve Your Table</h2>
+        <p class="modal-sub">Book instantly via Google Maps &amp; official dining partners, or send a direct WhatsApp request below.</p>
+
+        <div class="google-reserve-panel">
+          <div class="google-reserve-panel__head">
+            <span>Instant Reservation via Google &amp; Partners</span>
+          </div>
+          <div class="google-reserve-links">
+            <a
+              href="https://www.google.com/maps/search/malhar+tribes/data=!4m2!3m1!1s0x3be7c8145cb7388b:0xc124c6735ae2edac"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reserve-partner-btn reserve-partner-btn--google"
+            >
+              <strong>Google Maps Reserve</strong>
+              <span>Open Official Listing ↗</span>
+            </a>
+            <a
+              href="https://www.eazydiner.com/mumbai/malhar-tribes-marol-central-mumbai-672921"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reserve-partner-btn"
+            >
+              <strong>EazyDiner</strong>
+              <span>Instant Table &amp; Offers ↗</span>
+            </a>
+            <a
+              href="https://www.district.in/dining/mumbai/malhar-tribes-marol"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reserve-partner-btn"
+            >
+              <strong>District (Zomato)</strong>
+              <span>Book Dining Slot ↗</span>
+            </a>
+            <a
+              href="https://www.swiggy.com/restaurants/mumbai/marol/malhar-tribes-597524/dineout"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reserve-partner-btn"
+            >
+              <strong>Swiggy Dineout</strong>
+              <span>Reserve &amp; Bill Deals ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="booking-divider"><span>Or Request Direct Table via Restaurant</span></div>
+
+        <form id="bookingForm" class="booking-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="guestName">Full Name</label>
+              <input type="text" id="guestName" required placeholder="e.g., Rohan Kulkarni" />
+            </div>
+            <div class="form-group">
+              <label for="guestPhone">Phone Number</label>
+              <input type="tel" id="guestPhone" required placeholder="e.g., 98201 55432" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookingDate">Date</label>
+              <input type="date" id="bookingDate" required />
+            </div>
+            <div class="form-group">
+              <label for="bookingTime">Session &amp; Time</label>
+              <select id="bookingTime" required>
+                <option value="12:30 PM (Coastal Lunch / Thali)">12:30 PM — Coastal Lunch / Thali</option>
+                <option value="07:00 PM (Early Dinner &amp; Cocktails)">07:00 PM — Early Dinner &amp; Cocktails</option>
+                <option value="08:30 PM (Live Music Dinner)">08:30 PM — Live Music Dinner</option>
+                <option value="10:30 PM (Late-Night Bar &amp; Grills)">10:30 PM — Late-Night Bar &amp; Grills (Till 1:30 AM)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="partySize">Party Size</label>
+              <select id="partySize">
+                <option value="2 Guests">2 Guests</option>
+                <option value="4 Guests" selected>4 Guests</option>
+                <option value="6 Guests">6 Guests</option>
+                <option value="8–14 Guests (Group Table)">8–14 Guests (Group Table)</option>
+                <option value="15+ Guests (Team Party / Celebration)">15+ Guests (Team Party / Celebration)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="seatingZone">Seating Zone</label>
+              <select id="seatingZone">
+                <option value="Open-Air Goa Shack Courtyard">Open-Air Goa Shack Courtyard</option>
+                <option value="Near Live Music Stage">Near Live Music Stage</option>
+                <option value="Indoor AC Dining &amp; Bar">Indoor AC Dining &amp; Bar</option>
+                <option value="No Preference">No Preference</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingNotes">Special Requests (Optional)</label>
+            <input type="text" id="bookingNotes" placeholder="Pre-order Crab Thali, birthday celebration, veg table..." />
+          </div>
+
+          <button type="submit" class="btn btn--amber btn--full btn--lg">
+            Confirm Reservation Request
+          </button>
+        </form>
+      </div>
+
+      <div id="bookingSuccessState" hidden class="booking-success">
+        <div class="success-badge" aria-hidden="true">✓</div>
+        <h3>Table Request Prepared</h3>
+        <p id="bookingSummaryText"></p>
+        <div class="booking-success__actions">
+          <a id="whatsappLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--amber btn--full">
+            Send Booking via WhatsApp (+91 76660 00444)
+          </a>
+          <a
+            href="https://www.eazydiner.com/mumbai/malhar-tribes-marol-central-mumbai-672921"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--terracotta btn--full"
+          >
+            Or Book Instantly via EazyDiner (Google Partner) ↗
+          </a>
+          <a href="tel:+917666000444" class="btn btn--outline-light btn--full">
+            Call Restobar · 076660 00444
+          </a>
+          <button type="button" class="btn btn--ghost-light btn--full" id="resetBookingBtn">
+            Edit Reservation
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightboxModal" hidden role="dialog" aria-modal="true" aria-label="Gallery Lightbox">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close photo">&times;</button>
+    <button type="button" class="lightbox-nav lightbox-nav--prev" id="lightboxPrev" aria-label="Previous photo">&#8249;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-nav--next" id="lightboxNext" aria-label="Next photo">&#8250;</button>
+  </div>
+
+  <div class="toast" id="toastNotice" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
